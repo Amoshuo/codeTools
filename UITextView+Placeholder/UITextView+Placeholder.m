@@ -49,4 +49,12 @@
     self.placeholderLabel.hidden = self.text.length > 0;
 }
 
+/// 光标颜色
+- (void)setTextViewCursorColor:(UIColor *)color {
+#if TARGET_OS_MACCATALYST
+    NSObject * obj = [self valueForKey:@"textInputTraits"];
+    [obj setValue:color forKey:@"insertionPointColor"];
+#endif
+}
+
 @end

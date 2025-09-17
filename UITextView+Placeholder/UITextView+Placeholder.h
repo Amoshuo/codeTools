@@ -15,6 +15,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, strong) UILabel *placeholderLabel;
 
 - (void)setPlaceholder:(NSString *)placeholder;
+/// 光标颜色
+- (void)setTextViewCursorColor:(UIColor *)color;
 
 @end
 
